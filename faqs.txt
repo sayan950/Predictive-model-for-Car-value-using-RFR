@@ -1,0 +1,9 @@
+Which ML algorithm are you using?
+from sklearn.ensemble import RandomForestRegressor
+
+Where are you training the model?
+model.fit(X_train, y_train)
+model.fit(X, y)
+
+Where are you evaluating the model?
+train_test_split(
